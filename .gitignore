@@ -54,3 +54,24 @@ compile_commands.json
 *creator.user*
 
 *_qmlcache.qrc
+
+# Local CMake presets
+CMakeUserPresets.json
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# IDE files
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
