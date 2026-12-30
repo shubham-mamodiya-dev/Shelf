@@ -14,7 +14,7 @@ class Shelf(ConanFile):
         "build_type",
     )
 
-    requires = ("gtest/1.18.0",)
+    requires = ("gtest/1.18.0", "fmt/11.0.2")
 
     def layout(self):
         # Keep Conan-generated files in a predictable location.
